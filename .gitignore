@@ -1,0 +1,60 @@
+# ==========================================
+# 1. 你原本的自定义规则与保留项
+# ==========================================
+Guided-Vision-udp-hand/*.blob
+**/__pycache__/**
+
+# 以下是你原本注释掉的 Unity 核心配置（保持注释，允许 Git 追踪它们，这是正确的）
+#Guided-Vision-udp-hand/ProjectSettings/Packages/com.unity.testtools.codecoverage/Settings.json
+#Guided-Vision-udp-hand/Assets/Oculus/OculusProjectConfig.asset
+#Guided-Vision-udp-hand/ProjectSettings/ProjectSettings.asset
+#Guided-Vision-udp-hand/Assets/Resources/OVRBuildConfig.asset
+#Guided-Vision-udp-hand/Assets/Oculus/OculusProjectConfig.asset.meta
+#Guided-Vision-udp-hand/Assets/Resources/OVRBuildConfig.asset.meta
+
+# ==========================================
+# 2. 补充的 Guided-Vision-udp-hand 项目大文件与缓存忽略
+# ==========================================
+Guided-Vision-udp-hand/[Ll]ibrary/
+Guided-Vision-udp-hand/[Tt]emp/
+Guided-Vision-udp-hand/[Oo]bj/
+Guided-Vision-udp-hand/[Bb]uild/
+Guided-Vision-udp-hand/[Bb]uilds/
+Guided-Vision-udp-hand/[Ll]ogs/
+Guided-Vision-udp-hand/[Mm]emoryCaptures/
+Guided-Vision-udp-hand/[Uu]serSettings/
+
+# 排除 Asset Store 缓存与崩溃报告
+Guided-Vision-udp-hand/[Aa]ssets/AssetStoreTools*
+Guided-Vision-udp-hand/CrashReport*
+
+# ==========================================
+# 3. 各种 IDE（VS Code / VS / Rider）生成的工程文件
+# ==========================================
+Guided-Vision-udp-hand/.vscode/
+Guided-Vision-udp-hand/.vs/
+Guided-Vision-udp-hand/.idea/
+Guided-Vision-udp-hand/*.csproj
+Guided-Vision-udp-hand/*.unityproj
+Guided-Vision-udp-hand/*.sln
+Guided-Vision-udp-hand/*.suo
+Guided-Vision-udp-hand/*.tmp
+Guided-Vision-udp-hand/*.user
+Guided-Vision-udp-hand/*.userprefs
+Guided-Vision-udp-hand/*.pidb
+Guided-Vision-udp-hand/*.booproj
+Guided-Vision-udp-hand/*.svd
+Guided-Vision-udp-hand/*.pdb
+Guided-Vision-udp-hand/*.opendb
+Guided-Vision-udp-hand/*.VC.db
+
+# ==========================================
+# 4. 操作系统产生的临时文件
+# ==========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
